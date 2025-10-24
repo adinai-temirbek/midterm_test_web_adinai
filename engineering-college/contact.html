@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contact Engineering College — get in touch with admissions or support.">
+    <title>Contact | Engineering College</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Main site CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Contact Page CSS -->
+    <link rel="stylesheet" href="css/contact.css">
+</head>
+
+<body>
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <span class="brand-icon">EC</span>
+            <span class="brand-text ms-2">Engineering College</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+                <li class="nav-item"><a class="nav-link" href="student-life.html">Student Life</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-3"><a class="btn btn-primary btn-sm px-4" href="registration.html">Register</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero text-center">
+    <div class="container mt-5 pt-5">
+        <h1>Get in Touch With Us</h1>
+        <p class="lead text-light mt-3 mb-0">Have questions or need assistance? We’re here to help.</p>
+    </div>
+</header>
+
+<!-- Contact Form Section -->
+<section class="section-padding">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="form-card p-4 shadow-lg rounded-4">
+                    <h2 class="text-center mb-4">Contact Form</h2>
+
+                    <form id="contactForm" novalidate>
+                        <!-- Name -->
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Your full name" required>
+                            <div class="invalid-feedback">Please enter your full name.</div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="example@email.com" required>
+                            <div class="invalid-feedback">Please provide a valid email address.</div>
+                        </div>
+
+                        <!-- Subject -->
+                        <div class="mb-3">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" id="subject" class="form-control" placeholder="Subject" required>
+                            <div class="invalid-feedback">Please enter a subject.</div>
+                        </div>
+
+                        <!-- Message -->
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" class="form-control" rows="4" placeholder="Your message" required></textarea>
+                            <div class="invalid-feedback">Please write your message.</div>
+                        </div>
+
+                        <!-- Anti-Spam -->
+                        <div class="mb-3">
+                            <label for="antispam" class="form-label d-block">
+                                Anti-Spam Check:
+                                <span class="antispam-equation fw-semibold"></span>
+                            </label>
+                            <input type="number" id="antispam" class="form-control" placeholder="Enter your answer" required>
+                            <div class="invalid-feedback">Please answer the anti-spam question correctly.</div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100 py-2">Send Message</button>
+
+                        <div id="contactMessage" class="alert mt-4 d-none" role="alert"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="py-4 bg-dark text-center text-white mt-5">
+    <p class="mb-0">&copy; 2025 Engineering College. All Rights Reserved.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Contact JS -->
+<script src="js/contact.js"></script>
+</body>
+</html>

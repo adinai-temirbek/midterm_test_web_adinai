@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student life at Engineering College — explore campus culture, clubs, events, and opportunities.">
+    <title>Student Life | Engineering College</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- Fixed Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top glass-nav">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <span class="brand-icon">EC</span>
+            <span class="brand-text ms-2">Engineering College</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto align-items-lg-center">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="admissions.html">Admissions</a></li>
+                <li class="nav-item"><a class="nav-link active" href="student-life.html">Student Life</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                <li class="nav-item ms-lg-3"><a class="btn btn-primary btn-sm px-4" href="registration.html">Register Now</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<header class="section-padding text-center bg-light">
+    <div class="container mt-5 pt-4">
+        <span class="badge bg-primary mb-3">Student Life</span>
+        <h1 class="display-5 fw-bold mb-3">Life at Engineering College</h1>
+        <p class="lead text-muted mb-0">More than just classrooms — a vibrant community of innovation, culture, and discovery.</p>
+    </div>
+</header>
+
+<!-- Campus Life Section -->
+<section class="section-padding">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <h2 class="section-title">Experience Campus Life</h2>
+                <p class="section-subtitle">From student clubs to international festivals, campus life at Engineering College is dynamic, inclusive, and full of opportunities to grow beyond academics.</p>
+                <ul class="list-unstyled mt-4">
+                    <li class="mb-3"><strong>👩‍🔬 Innovation Labs:</strong> Work on real-world projects with access to top equipment.</li>
+                    <li class="mb-3"><strong>🌍 Global Culture:</strong> Join international exchange events and language clubs.</li>
+                    <li class="mb-3"><strong>🎭 Arts & Sports:</strong> Express creativity or compete in college leagues.</li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <div class="image-grid">
+                    <div class="grid-item grid-item-1">
+                        <img src="assets/campus1.jpg" alt="Students collaborating in engineering lab" class="w-100 h-100 object-fit-cover">
+                    </div>
+                    <div class="grid-item">
+                        <img src="assets/campus2.jpg" alt="College festival" class="w-100 h-100 object-fit-cover">
+                    </div>
+                    <div class="grid-item">
+                        <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRASOfHOl_E85UCLRpgnczNiN-Io52eu6fZ3VoQUr3_OjhsvQTF0OFavkuh63PRvgwjp4Y&usqp=CAU alt="Students playing sports" class="w-100 h-100 object-fit-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Clubs & Events with Tabs -->
+<section class="section-padding bg-light">
+    <div class="container text-center">
+        <h2 class="section-title mb-4">Clubs & Events</h2>
+        <p class="section-subtitle mb-5">Choose your interest — from robotics to music, there’s a place for everyone.</p>
+
+        <ul class="nav nav-pills justify-content-center mb-4" id="clubTabs" role="tablist">
+            <li class="nav-item"><button class="nav-link active" id="tech-tab" data-bs-toggle="pill" data-bs-target="#tech" type="button" role="tab">Tech Clubs</button></li>
+            <li class="nav-item"><button class="nav-link" id="cultural-tab" data-bs-toggle="pill" data-bs-target="#cultural" type="button" role="tab">Cultural Clubs</button></li>
+            <li class="nav-item"><button class="nav-link" id="sports-tab" data-bs-toggle="pill" data-bs-target="#sports" type="button" role="tab">Sports & Fitness</button></li>
+        </ul>
+
+        <div class="tab-content" id="clubTabsContent">
+            <div class="tab-pane fade show active" id="tech" role="tabpanel" aria-labelledby="tech-tab">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="program-card h-100">
+                            <div class="program-icon mb-3">🤖</div>
+                            <h4>Robotics Club</h4>
+                            <p class="text-muted">Design, build, and compete in national robotics challenges.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="program-card h-100">
+                            <div class="program-icon mb-3">💡</div>
+                            <h4>Innovation Hub</h4>
+                            <p class="text-muted">Collaborate on startups and hackathons with peers and mentors.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="program-card h-100">
+                            <div class="program-icon mb-3">🧮</div>
+                            <h4>Data Science Club</h4>
+                            <p class="text-muted">Analyze real datasets and learn to make data-driven decisions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="cultural" role="tabpanel" aria-labelledby="cultural-tab">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="program-card h-100">
+                            <div class="program-icon mb-3">🎨</div>
+                            <h4>Art & Photography</h4>
+                            <p class="text-muted">Capture the world through your lens or showcase creative art pieces.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="program-card h-100">
+                            <div class="program-icon mb-3">🎤</div>
+                            <h4>Music Society</h4>
+                            <p class="text-muted">Perform, jam, and collaborate with fellow music lovers.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="program-card h-100">
+                            <div class="program-icon mb-3">🕺</div>
+                            <h4>Drama & Dance Club</h4>
+                            <p class="text-muted">Express creativity and confidence through stage performances.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-pane fade" id="sports" role="tabpanel" aria-labelledby="sports-tab">
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="program-card h-100">
+                            <div class="program-icon mb-3">⚽</div>
+                            <h4>Soccer Team</h4>
+                            <p class="text-muted">Join the college league or train for inter-university championships.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="program-card h-100">
+                            <div class="program-icon mb-3">🏋️</div>
+                            <h4>Fitness Club</h4>
+                            <p class="text-muted">Stay healthy with regular workouts and wellness programs.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="program-card h-100">
+                            <div class="program-icon mb-3">🏸</div>
+                            <h4>Badminton Club</h4>
+                            <p class="text-muted">Play for fun or compete — all skill levels welcome.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- News / Announcements -->
+<section class="section-padding">
+    <div class="container">
+        <div class="text-center mb-5">
+            <span class="badge bg-primary mb-3">Campus Updates</span>
+            <h2 class="display-6 fw-bold">Latest News & Events</h2>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="program-card h-100">
+                    <img src=https://blog.fenstermaker.com/wp-content/uploads/2023/01/Top-Engineering-Schools-1200x628.jpg alt="Engineering Expo event" class="rounded mb-3">
+                    <h4>Engineering Expo 2025</h4>
+                    <p class="text-muted mb-2">Student innovations showcased to industry leaders.</p>
+                    <small class="text-primary">March 12, 2025</small>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="program-card h-100">
+                    <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSs5-t-ZTxUBUVSyWN_0AWQrKhV6lPgPThtYA7a5ThTDmCJqFQfVkphx3kANcAcQAMsa3E&usqp=CAU alt="Cultural festival event" class="rounded mb-3">
+                    <h4>Global Culture Fest</h4>
+                    <p class="text-muted mb-2">A celebration of cultural diversity across 30+ nationalities.</p>
+                    <small class="text-primary">April 8, 2025</small>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="program-card h-100">
+                    <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRASOfHOl_E85UCLRpgnczNiN-Io52eu6fZ3VoQUr3_OjhsvQTF0OFavkuh63PRvgwjp4Y&usqp=CAU alt="Volunteer day event" class="rounded mb-3">
+                    <h4>Volunteer Day</h4>
+                    <p class="text-muted mb-2">Students contributed 2000+ hours to community service projects.</p>
+                    <small class="text-primary">May 2, 2025</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Back to Top Button -->
+<button id="backToTop" class="btn btn-primary position-fixed" style="bottom: 30px; right: 30px; display:none;">↑</button>
+
+<!-- Footer -->
+<footer class="py-4 bg-dark text-center text-white">
+    <p class="mb-0">&copy; 2025 Engineering College. All Rights Reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    // Back-to-top button behavior
+    const backToTop = document.getElementById('backToTop');
+    window.addEventListener('scroll', () => {
+        if (window.scrollY > 400) {
+            backToTop.style.display = 'block';
+        } else {
+            backToTop.style.display = 'none';
+        }
+    });
+    backToTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+</script>
+</body>
+</html>

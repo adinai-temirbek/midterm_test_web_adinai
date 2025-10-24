@@ -1,0 +1,32 @@
+.form-card {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 2rem;
+}
+
+form input:required,
+form select:required {
+    border-color: #ced4da;
+}
+
+/* Show validation only after submission */
+form.was-validated input:invalid,
+form.was-validated select:invalid {
+    border-color: #dc3545 !important;
+}
+
+form.was-validated input:valid,
+form.was-validated select:valid {
+    border-color: #198754 !important;
+}
+
+/* Legend spacing fix */
+fieldset legend {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.invalid-feedback {
+    font-size: 0.9rem;
+}

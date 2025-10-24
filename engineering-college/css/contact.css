@@ -1,0 +1,40 @@
+/* -----------------------------
+   Contact Page Custom Styles
+------------------------------ */
+
+/* Hero */
+.form-card {
+    background: #fff;
+    border-radius: 1rem;
+    padding: 2rem;
+}
+
+/* Neutral input style until validation */
+form input:required,
+form textarea:required {
+    border-color: #ced4da;
+}
+
+/* Validation states */
+form.was-validated input:invalid,
+form.was-validated textarea:invalid {
+    border-color: #dc3545 !important;
+}
+
+form.was-validated input:valid,
+form.was-validated textarea:valid {
+    border-color: #198754 !important;
+}
+
+.antispam-equation {
+    display: inline-block;
+    background: #e9f2ff;
+    color: #0047ff;
+    padding: 0.15rem 0.5rem;
+    border-radius: 0.5rem;
+    margin-left: 0.25rem;
+}
+
+.invalid-feedback {
+    font-size: 0.9rem;
+}
